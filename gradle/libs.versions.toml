@@ -5,7 +5,7 @@
 assertj = "3.27.7"
 auth0-jwt = "4.6.2"
 bouncy-castle = "1.87"
-dagger = "2.60.1"
+dagger = "2.61"
 dropwizard = "5.0.2"
 h2 = "2.5.252"
 hikaricp = "7.1.0"
